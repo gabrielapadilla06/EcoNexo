@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EcoNexoMobile/EcoNexoMobile.csproj" Id="fa4169ed-2051-4b8f-af4c-f984fe008562">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="EcoNexoWeb/EcoNexoWeb.csproj" />
+</Solution>

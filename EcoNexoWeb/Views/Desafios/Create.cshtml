@@ -1,0 +1,60 @@
+@model EcoNexoWeb.Models.Desafio
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Desafio</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="ExpedicionId" class="control-label"></label>
+                <input asp-for="ExpedicionId" class="form-control" />
+                <span asp-validation-for="ExpedicionId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Expedicion" class="control-label"></label>
+                <input asp-for="Expedicion" class="form-control" />
+                <span asp-validation-for="Expedicion" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Escenario" class="control-label"></label>
+                <input asp-for="Escenario" class="form-control" />
+                <span asp-validation-for="Escenario" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Explicacion" class="control-label"></label>
+                <input asp-for="Explicacion" class="form-control" />
+                <span asp-validation-for="Explicacion" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="EsRetoDiario" class="control-label"></label>
+                <input asp-for="EsRetoDiario" class="form-check-input" />
+                <span asp-validation-for="EsRetoDiario" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Opciones" class="control-label"></label>
+                <input asp-for="Opciones" class="form-control" />
+                <span asp-validation-for="Opciones" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>

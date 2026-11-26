@@ -1,0 +1,15 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:EcoNexoMobile.ViewModels"
+             x:Class="EcoNexoMobile.Views.LoginPage"
+             x:DataType="vm:LoginViewModel"
+             Shell.NavBarIsVisible="False">
+    <VerticalStackLayout Padding="30" Spacing="16" VerticalOptions="Center">
+        <Image Source="dotnet_bot.png" HeightRequest="120" />
+        <Label Text="Eco-Nexo" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center" />
+        <Entry Placeholder="Correo" Text="{Binding Correo}" Keyboard="Email" />
+        <Entry Placeholder="Contraseña" Text="{Binding Contrasena}" IsPassword="True" />
+        <Button Text="Ingresar" Command="{Binding IngresarCommand}" BackgroundColor="#2E7D32" />
+        <Label Text="¿No tienes cuenta? Regístrate" HorizontalOptions="Center" TextColor="#2E7D32" />
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,21 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:EcoNexoMobile.ViewModels"
+             xmlns:m="clr-namespace:EcoNexoMobile.Models"
+             x:Class="EcoNexoMobile.Views.GuardianpediaPage"
+             x:DataType="vm:GuardianpediaViewModel"
+             Title="Guardianpedia">
+    <CollectionView ItemsSource="{Binding Especies}" ItemsLayout="VerticalGrid, 2" Margin="8">
+        <CollectionView.ItemTemplate>
+            <DataTemplate x:DataType="m:Especie">
+                <Border Margin="6" Padding="8" StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="4">
+                        <Image Source="{Binding FotoUrl}" HeightRequest="100" Aspect="AspectFit" />
+                        <Label Text="{Binding Nombre}" FontAttributes="Bold" />
+                        <Label Text="{Binding EstadoConservacion}" FontSize="12" />
+                    </VerticalStackLayout>
+                </Border>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>
+</ContentPage>

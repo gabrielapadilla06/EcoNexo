@@ -1,0 +1,65 @@
+@model IEnumerable<EcoNexoWeb.Models.Desafio>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ExpedicionId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Expedicion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Escenario)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Explicacion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EsRetoDiario)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Opciones)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.ExpedicionId)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Expedicion)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Escenario)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Explicacion)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.EsRetoDiario)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Opciones)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

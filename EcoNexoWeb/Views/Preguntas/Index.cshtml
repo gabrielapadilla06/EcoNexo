@@ -1,0 +1,83 @@
+@model IEnumerable<EcoNexoWeb.Models.PreguntaTrivia>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ExpedicionId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Expedicion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Enunciado)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.OpcionA)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.OpcionB)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.OpcionC)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.OpcionD)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.RespuestaCorrecta)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Explicacion)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.ExpedicionId)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Expedicion)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Enunciado)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.OpcionA)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.OpcionB)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.OpcionC)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.OpcionD)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.RespuestaCorrecta)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Explicacion)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
